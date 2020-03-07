@@ -13,8 +13,9 @@ If you notice that something is missing, please open an issue so I can add the d
 | `lm_sensors` | CPU temperature sensor | CPU temperature widgets |
 | `upower` | Abstraction for enumerating power devices, listening to device events and more | Battery widgets |
 | `acpid` | Daemon for delivering ACPI events | Charger notifications |
-| `pulseaudio`, `libpulse` | Sound system **(Installed by default on most distros)** | Volume widgets and keybinds |
+| `pulseaudio` | Sound system **(Installed by default on most distros)** | Volume widgets and keybinds |
 | `jq` | Parses `json` output | Weather widgets |
+| `inotify-tools` |  Monitors filesystem events | Brightness widget updates |
 | `fortune-mod` | Displays random quotations (fortune cookies) | Fortune widget |
 | `redshift` | Controls screen temperature | Night mode command |
 | `mpd` | Server-side application for playing music | Music widgets |
