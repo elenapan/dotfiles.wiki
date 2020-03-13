@@ -1,4 +1,4 @@
-After you make changes to the `awesome` configuration, it is possible that get error notifications and / or your desktop is falling back to the default AwesomeWM config.
+After you make changes to the `awesome` configuration, it is possible that you get error notifications and / or your desktop is falling back to the default AwesomeWM config.
 
 Usually it is a silly syntax error like a forgotten `,` or `=`.
 Other times it is more complicated.
