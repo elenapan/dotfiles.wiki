@@ -11,7 +11,6 @@ If you notice that something is missing, please open an issue so I can add the d
 | `rofi` | Window switcher, application launcher and dmenu replacement | (explains itself) |
 | `light` | Gets/Sets screen brightness | Brightness keybinds |
 | `lm_sensors` | CPU temperature sensor | CPU temperature widgets |
-| `upower` | Abstraction for enumerating power devices, listening to device events and more | Battery widgets |
 | `acpid` | Daemon for delivering ACPI events | Charger notifications |
 | `pulseaudio` | Sound system **(Installed by default on most distros)** | Volume widgets and keybinds |
 | `jq` | Parses `json` output | Weather widgets |
