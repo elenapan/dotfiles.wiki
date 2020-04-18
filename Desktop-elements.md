@@ -1,7 +1,12 @@
+# Elements
+
+Did you press some random key combo and something weird appeared on your screen? 
+It is probably one of the elements below.
+
 
 ## Dashboard
-+ Activate it with `super+F1`, or by middle clicking anywhere on the desktop.
-+ Dismiss with `escape`, `q` or `F1` or `middle click`.
++ Activate it with <kbd>super+F1</kbd>, or by middle clicking anywhere on the desktop.
++ Dismiss with <kbd>escape</kbd>, <kbd>q</kbd> or <kbd>F1</kbd> or `middle click`.
 + You can scroll on the calendar to switch to the previous / next month. Left click to reset.
 + The fortune box requires `fortune-mod`. Clicking it gives you a new fortune cookie :)
 + The brightness bar requires `light`.
@@ -9,7 +14,7 @@
 + The camera icon takes a screenshot instantly on left click and with a 5 second delay on right click. Requires "screenshot.sh" from my repo. Alternatively you can set your own screenshot command.
 
 ## Sidebar
-+ Can be toggled with `super+grave` (`grave` is the key under Escape).
++ Can be toggled with <kbd>super+grave</kbd> (<kbd>grave</kbd> is the key under Escape).
 + Can be activated by moving the mouse to the edge of the screen and hidden by moving the mouse out of it (these settings can be easily enabled/disabled in your `user` preferences in rc.lua).
 + By default it is always above windows, and does not grab your keyboard (so you can have it open while doing something else, or just toggle it for a second to check your battery while you are watching something in fullscreen).
 + Most widgets (volume, search, exit, music...) are clickable.
@@ -25,4 +30,4 @@
   + <kbd>r</kbd> to reboot
   + <kbd>s</kbd> to suspend
   + <kbd>e</kbd> to exit (logout)
-  + <kbd>l</kbd> to lock
+  + <kbd>l</kbd> to lock with the built-in lock screen
