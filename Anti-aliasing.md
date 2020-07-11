@@ -1,12 +1,6 @@
 
 ## Anti-aliasing
-AwesomeWM can anti-alias titlebars, but not the client content itself.
-
-The `ephemeral` window decoration theme implements anti-aliasing by adding anti-aliased titlebars at the top and bottom of the window, in order to round all 4 corners.
-
-For some windows, (check `wants_equal_padding(c)` function in `config/awesome/decorations/themes/ephemeral.lua`) 4 titlebars are added instead of 2 in order to create equal padding around all window sides.
-
-Additionally, anti-aliasing can be applied to any wibox by making its background color transparent and putting all its items in a shaped container with the desired background color.
+Anti-aliasing can be applied to any wibox by making its background color transparent and putting all its items in a shaped container with the desired background color.
 
 Here is an example of an anti-aliased wibox.
 
