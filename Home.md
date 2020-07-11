@@ -1,5 +1,6 @@
 Welcome to my wiki!
 
+<img width="80%" src="assets/banner.png" />
 
 I will try to make articles that answer people's most common questions here.
 

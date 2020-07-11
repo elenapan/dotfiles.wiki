@@ -1,7 +1,7 @@
 1. Follow the [configuration setup guide](https://github.com/elenapan/dotfiles#setup).
 
 2. Set the AwesomeWM theme.
-   
+
    You will need to edit `rc.lua` in order to switch the theme to `lovelace`, which is the code name for the 'Mechanical Love' theme.
 
    At the top of the file you can choose the themes of various components.
