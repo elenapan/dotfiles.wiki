@@ -24,6 +24,6 @@ cp liblua_pam.so ~/.config/awesome/
 ```
 
 If you do not want to install it, no worries!
-You can set a custom lock screen password in your user preferences (see next section).
+You can set a custom lock screen password in your user preferences inside `rc.lua`.
 
 The lock screen will automatically determine the authentication method depending on whether `lua-pam` is installed or not.
