@@ -17,10 +17,9 @@ It is probably one of the elements below.
 + Activate it with <kbd>super+F1</kbd>, or by middle clicking anywhere on the desktop.
 + Dismiss with <kbd>escape</kbd>, <kbd>q</kbd> or <kbd>F1</kbd> or `middle click`.
 + You can scroll on the calendar to switch to the previous / next month. Left click to reset.
-+ The fortune box requires `fortune-mod`. Clicking it gives you a new fortune cookie :)
-+ The brightness bar requires `light`.
++ Clicking the fortune box gives you a new fortune cookie :)
 + The bell icon suspends / re-enables notifications on click.
-+ The camera icon takes a screenshot instantly on left click and with a 5 second delay on right click. Requires "screenshot.sh" from my repo. Alternatively you can set your own screenshot command.
++ The camera icon takes a screenshot instantly on left click and with a 5 second delay on right click.
 
 ## Sidebar
 + Can be toggled with <kbd>super+grave</kbd> (<kbd>grave</kbd> is the key under Escape).
