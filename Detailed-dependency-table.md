@@ -21,4 +21,5 @@ If you notice that something is missing, please open an issue so I can add the d
 | `mpc` | Minimalist command line interface to MPD | Music widgets |
 | `maim` | Takes screenshots (improved `scrot`) | Screenshot keybinds |
 | `feh` | Image viewer and wallpaper setter | Screenshot previews, wallpapers |
+| `xdotool` | command-line automation tool | Sending keys to `ncmpcpp` |
 | [openweathermap](https://openweathermap.org/) key | Provides weather data | Weather widgets |
