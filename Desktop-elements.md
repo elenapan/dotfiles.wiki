@@ -7,8 +7,8 @@ It is probably one of the elements below.
 + Activate it with <kbd>super+tab</kbd>. It will instantly take you to the previous window in history.
 + Releasing <kbd>super</kbd> will hide it.
 + It is **fully clickable**, and uses the same mousebinds set in  `keys.tasklist_buttons` inside `keys.lua`.
-+ While visible, pressing <kbd>tab</kbd> or <kbd>j</kbd> will start cycling through windows in the current tag.
-+ Cycle backwards with <kbd>k</kbd>.
++ While visible, pressing <kbd>tab</kbd>, <kbd>j</kbd> or <kbd>down arrow</kbd> will start cycling through windows in the current tag.
++ Cycle backwards with <kbd>k</kbd> or <kbd>up arrow</kbd>.
 + Close the current window with <kbd>d</kbd> or <kbd>q</kbd>
 + Minimize the current window with <kbd>n</kbd>.
 + Unminimize a client with <kbd>u</kbd>, starting from the top of the list and moving downwards.
