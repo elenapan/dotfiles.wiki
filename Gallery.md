@@ -1,17 +1,17 @@
 # Amarena
-<a href="https://reddit.com/r/unixporn/comments/hpakeu/"><img width="600px" src="assets/amarena.png"></a>
+<img width="600px" src="assets/amarena.png">
 
 # Ephemeral
-<a href="https://www.reddit.com/r/unixporn/comments/ckg0xl/"><img width="600px" src="assets/ephemeral.png"></a>
+<img width="600px" src="assets/ephemeral.png">
 
 # Skyfall
-<a href="https://www.reddit.com/r/unixporn/comments/atkn5b"><img width="600px" src="assets/skyfall.png"></a>
+<img width="600px" src="assets/skyfall.png">
 
 # Lovelace
-<a href="https://www.reddit.com/comments/a900p7"><img width="600px" src="assets/lovelace.png"></a>
+<img width="600px" src="assets/lovelace.png">
 
 # Manta
-<a href="https://www.reddit.com/r/unixporn/comments/9ji6uu/awesome_cake_day/"><img width="600px" src="assets/manta.png"></a>
+<img width="600px" src="assets/manta.png">
 
 # Reasons
-<a href="https://www.reddit.com/r/unixporn/comments/8jxpxc"><img width="600px" src="assets/reasons.png"></a>
+<img width="600px" src="assets/reasons.png">
