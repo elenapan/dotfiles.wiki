@@ -14,7 +14,7 @@
 feh --bg-fill /path/to/keyboards-wallpaper
 ```
 
-4. Set the colorscheme to [this](https://github.com/elenapan/dotfiles/blob/master/.xfiles/lovelace)
+4. Set the colorscheme to [this](https://github.com/elenapan/dotfiles/blob/master/config/colorschemes/lovelace)
 
 ```shell
 xrdb -merge /path/to/lovelace-colorscheme
