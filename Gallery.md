@@ -1,20 +1,20 @@
-# Aphelion
+# [SwayFX] Aphelion
 <img width="600px" src="assets/aphelion.png">
 
-# Amarena
+# [Awesome] Amarena
 <img width="600px" src="assets/amarena.png">
 
-# Ephemeral
+# [Awesome] Ephemeral
 <img width="600px" src="assets/ephemeral.png">
 
-# Skyfall
+# [Awesome] Skyfall
 <img width="600px" src="assets/skyfall.png">
 
-# Lovelace
+# [Awesome] Lovelace
 <img width="600px" src="assets/lovelace.png">
 
-# Manta
+# [Awesome] Manta
 <img width="600px" src="assets/manta.png">
 
-# Reasons
+# [Awesome] Reasons
 <img width="600px" src="assets/reasons.png">
